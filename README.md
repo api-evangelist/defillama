@@ -72,16 +72,32 @@ DefiLlama is the largest open-source DeFi TVL and yield aggregator. It publishes
 
 Everything profiled for DefiLlama is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/defillama/](https://apis.io/providers/defillama/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (24)
 
 - [DefiLlama Public API](https://apis.io/apis/defillama/public-api/) — Free, no-auth REST API exposing 31+ endpoints for protocol TVL, chain TVL, coin prices, stablecoin metrics, yield pools, DEX volumes, and fees. Underpins…
 - [DefiLlama Pro API](https://apis.io/apis/defillama/pro-api/) — Paid REST API ($300/month) with higher rate limits and 38 exclusive endpoints covering token unlocks, cross-chain bridges, digital-asset treasury data, and…
 - [DefiLlama Coins API](https://apis.io/apis/defillama/defillama-coins-api/) — The Coins API from DefiLlama — 7 operation(s) for coins.
-- [DefiLlama Fees API](https://apis.io/apis/defillama/defillama-fees-api/) — The Fees API from DefiLlama — 3 operation(s) for fees.
 - [DefiLlama Stablecoins API](https://apis.io/apis/defillama/defillama-stablecoins-api/) — The Stablecoins API from DefiLlama — 6 operation(s) for stablecoins.
 - [DefiLlama TVL API](https://apis.io/apis/defillama/defillama-tvl-api/) — The TVL API from DefiLlama — 6 operation(s) for tvl.
 - [DefiLlama Volumes API](https://apis.io/apis/defillama/defillama-volumes-api/) — The Volumes API from DefiLlama — 7 operation(s) for volumes.
 - [DefiLlama Yields API](https://apis.io/apis/defillama/defillama-yields-api/) — The Yields API from DefiLlama — 2 operation(s) for yields.
+- [DefiLlama DAT API](https://apis.io/apis/defillama/defillama-dat-api/) — Digital Asset Treasury
+- [DefiLlama Dimensions API](https://apis.io/apis/defillama/defillama-dimensions-api/) — Unified dimension endpoints for fees, liquidations, DEX volumes, derivatives, options, aggregators, bridge aggregators, bridges, open interest, and…
+- [DefiLlama Equities API](https://apis.io/apis/defillama/defillama-equities-api/) — Stock market data for publicly traded companies. Data provided by [Twelve Data](https://twelvedata.com/)
+- [DefiLlama ETFs API](https://apis.io/apis/defillama/defillama-etfs-api/) — Tradfi ETFs
+- [DefiLlama fees and revenue API](https://apis.io/apis/defillama/defillama-fees-and-revenue-api/) — Data from our fees and revenue dashboard
+- [DefiLlama Financial Statements API](https://apis.io/apis/defillama/defillama-financial-statements-api/) — Protocol income statement and financial reporting data
+- [DefiLlama Forks API](https://apis.io/apis/defillama/defillama-forks-api/) — Fork TVL data and breakdowns by protocol
+- [DefiLlama main page API](https://apis.io/apis/defillama/defillama-main-page-api/) — Data from dashboards on our side menu
+- [DefiLlama Meta API](https://apis.io/apis/defillama/defillama-meta-api/) — Get information about your API Key
+- [DefiLlama Narratives API](https://apis.io/apis/defillama/defillama-narratives-api/) — Track performance of narratives
+- [DefiLlama Oracles API](https://apis.io/apis/defillama/defillama-oracles-api/) — Oracle TVL data and breakdowns by chain and protocol
+- [DefiLlama Perps API](https://apis.io/apis/defillama/defillama-perps-api/) — The perps API from DefiLlama — 4 operation(s) for perps.
+- [DefiLlama Pre IPO API](https://apis.io/apis/defillama/defillama-pre-ipo-api/) — Valuation history, funding rounds, and live tradeable markets for private, pre-IPO companies. Valuations are DefiLlama estimates reconciled from secondary…
+- [DefiLlama RWA API](https://apis.io/apis/defillama/defillama-rwa-api/) — Real World Asset assets, aggregate stats, and chain breakdowns
+- [DefiLlama token liquidity API](https://apis.io/apis/defillama/defillama-token-liquidity-api/) — Provides the available liquidity for swapping from one token to another on a specific chain
+- [DefiLlama Treasury API](https://apis.io/apis/defillama/defillama-treasury-api/) — Retrieve protocol treasury data
+- [DefiLlama Unlocks API](https://apis.io/apis/defillama/defillama-unlocks-api/) — Data about token unlocks from our Unlocks dashboard
 
 ### Published properties
 
@@ -97,7 +113,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Defillama Agentic Access](https://apis.io/agentic-access/defillama/defillama-agentic-access/)
+- [DefiLlama Agentic Access](https://apis.io/agentic-access/defillama/defillama-agentic-access/)
 
 #### Collections (7)
 
@@ -111,30 +127,47 @@ Postman and Open Collection request collections.
 - [DefiLlama Public Coins Volumes API](https://apis.io/collections/defillama/open-defillama-volumes-api/)
 - [DefiLlama Public Coins Yields API](https://apis.io/collections/defillama/open-defillama-yields-api/)
 
+#### Overlays (6)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [DefiLlama Coins Api Phrasing Overlay](https://apis.io/overlays/defillama/defillama-coins-api-phrasing-overlay/)
+- [DefiLlama Fees Api Phrasing Overlay](https://apis.io/overlays/defillama/defillama-fees-api-phrasing-overlay/)
+- [DefiLlama Stablecoins Api Phrasing Overlay](https://apis.io/overlays/defillama/defillama-stablecoins-api-phrasing-overlay/)
+- [DefiLlama Tvl Api Phrasing Overlay](https://apis.io/overlays/defillama/defillama-tvl-api-phrasing-overlay/)
+- [DefiLlama Volumes Api Phrasing Overlay](https://apis.io/overlays/defillama/defillama-volumes-api-phrasing-overlay/)
+- [DefiLlama Yields Api Phrasing Overlay](https://apis.io/overlays/defillama/defillama-yields-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [DefiLlama API Rules](https://apis.io/rules/defillama/defillama-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Defillama Authentication](https://apis.io/security/defillama/defillama-authentication/)
-- [Defillama Domain Security](https://apis.io/security/defillama/defillama-domain-security/)
+- [DefiLlama Authentication](https://apis.io/security/defillama/defillama-authentication/)
+- [DefiLlama Domain Security](https://apis.io/security/defillama/defillama-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Defillama Plans Pricing](https://apis.io/plans/defillama/defillama-plans-pricing/)
+- [DefiLlama Plans Pricing](https://apis.io/plans/defillama/defillama-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Defillama Rate Limits](https://apis.io/rate-limits/defillama/defillama-rate-limits/)
+- [DefiLlama Rate Limits](https://apis.io/rate-limits/defillama/defillama-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Defillama Finops](https://apis.io/finops/defillama/defillama-finops/)
+- [DefiLlama Finops](https://apis.io/finops/defillama/defillama-finops/)
 
 ## Where to find this API
 
@@ -142,23 +175,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.defillama.com/)
 - [Documentation](https://defillama.com/docs/api)
+- [API reference](https://api-docs.defillama.com/llms.txt)
 - [Pricing](https://defillama.com/pro-api)
+- [Support](https://defillama.com/support)
 - [Blog](https://defillama.com/press)
+- [Privacy policy](https://defillama.com/protocols/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 27.9** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 30.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 41.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 52.6 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 48.7** — agent-ready (gated down from agent-native)
+**Agent readiness 47.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -183,8 +219,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/defillama/](https://apis.io/providers/defillama/).
 
